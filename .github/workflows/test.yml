@@ -106,7 +106,7 @@ jobs:
         run: |
           echo "Validating HTML structure..."
           grep -q "<!DOCTYPE html>" index.html
-          grep -q "ChainVote" index.html
+          grep -q "NexusPoll" index.html
           echo "✓ HTML validation passed"
       
       - name: Check JavaScript syntax

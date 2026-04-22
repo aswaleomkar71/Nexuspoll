@@ -2,7 +2,7 @@
 
 > Decentralized, unstoppable polling powered by **Stellar Soroban Smart Contracts**. Every vote is immutable, transparent, and tamper-proof on-chain.
 
-[![CI/CD Pipeline](https://github.com/shritesh263/Nexsuspoll/actions/workflows/ci.yml/badge.svg)](https://github.com/shritesh263/Nexsuspoll/actions/workflows/ci.yml)
+[![CI/CD Pipeline](https://github.com/aswaleomkar71/Nexuspoll/actions/workflows/ci.yml/badge.svg)](https://github.com/aswaleomkar71/Nexuspoll/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://nexsuspoll.vercel.app)
 
 ## 🌐 Live Demo
